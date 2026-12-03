@@ -1,0 +1,16 @@
+version: 2
+models:
+  - name: mart_daily_weather
+    description: "Ежедневная сводка погодных показателей Челябинска."
+    columns:
+      - name: observation_date
+        tests: [not_null]
+      - name: city
+        tests: [not_null]
+  - name: mart_infrastructure_by_category
+    description: "Количество объектов городской инфраструктуры по категориям."
+    columns:
+      - name: category
+        tests: [not_null, unique]
+      - name: object_count
+        tests: [not_null]
